@@ -12,7 +12,7 @@ export async function GET(request: NextRequest) {
     if (!response.ok) {
       return NextResponse.json(
         { message: "Backend request failed" },
-        { status: response.status }
+        { status: response.status },
       );
     }
 
@@ -22,7 +22,7 @@ export async function GET(request: NextRequest) {
   } catch {
     return NextResponse.json(
       { message: "Could not reach backend" },
-      { status: 502 }
+      { status: 502 },
     );
   }
 }
