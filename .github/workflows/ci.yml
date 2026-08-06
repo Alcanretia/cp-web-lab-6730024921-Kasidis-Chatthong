@@ -8,6 +8,8 @@ concurrency:
 jobs:
   pre-check:
     uses: ./.github/workflows/pre.yml
+      permissions:
+        contents: write
   frontend-quality-gates:
     needs:
       - pre-check
